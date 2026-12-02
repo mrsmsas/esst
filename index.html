@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eSST — MRSM Sultan Azlan Shah</title>
+<meta name="description" content="Sistem Rekod &amp; Penjanaan Surat Setuju Terima (SST) kontraktor MRSM Sultan Azlan Shah">
+<meta name="theme-color" content="#12355b">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<meta property="og:title" content="eSST MRSM SAS">
+<meta property="og:description" content="Sistem Rekod &amp; Penjanaan Surat Setuju Terima (SST) kontraktor MRSM Sultan Azlan Shah">
+<meta property="og:image" content="https://mrsmsas.github.io/esst/logo.png">
+<style>
+  html,body{margin:0;height:100%;background:#f3f4f6;font-family:system-ui,sans-serif}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0}
+  #muat{position:fixed;inset:0;display:grid;place-items:center;color:#5b6475;text-align:center;z-index:1;padding:0 20px}
+  #muat p{margin:12px 0 0}
+  #muat a{color:#12355b;font-weight:600}
+  #bantuan{display:none;max-width:340px;margin:20px auto 0;padding:14px 16px;background:#fff;border:1px solid #d1d5db;border-radius:10px;font-size:14px;line-height:1.5;text-align:left}
+  #muat img{width:96px;height:96px;object-fit:contain}
+</style>
+</head>
+<body>
+<iframe id="app" src="https://script.google.com/macros/s/AKfycbwkfQsLI24dBWnCGhfyxG2QAyeXCu3b4LDY8q6X5NLF8Ggf7Ok_lyM8aoQO0oi288Jt5A/exec" title="eSST MRSM SAS" allow="clipboard-write"></iframe>
+<div id="muat"><div><img src="logo.png" alt="MRSM SAS"><p>Memuatkan eSST…</p>
+  <div id="bantuan"><strong>Lambat dimuatkan?</strong><br>
+    1. <a href="https://script.google.com/macros/s/AKfycbwkfQsLI24dBWnCGhfyxG2QAyeXCu3b4LDY8q6X5NLF8Ggf7Ok_lyM8aoQO0oi288Jt5A/exec" target="_blank" rel="noopener">Buka eSST terus</a><br>
+    2. Jika masih tidak keluar, mulakan semula pelayar, atau buka pautan ini dalam tetingkap Incognito / pelayar lain.</div>
+</div></div>
+<script>
+  // #muat berada di atas iframe supaya pautannya boleh diklik; dibuang sebaik aplikasi siap dimuat.
+  var muat = document.getElementById('muat');
+  var lambat = setTimeout(function () { document.getElementById('bantuan').style.display = 'block'; }, 10000);
+  document.getElementById('app').addEventListener('load', function () { clearTimeout(lambat); muat.style.display = 'none'; });
+</script>
+</body>
+</html>
