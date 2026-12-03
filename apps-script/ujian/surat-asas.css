@@ -1,0 +1,123 @@
+*{box-sizing:border-box}
+html,body{margin:0;background:#e5e9f0}
+.pages{display:flex;flex-direction:column;align-items:center;gap:16px}
+.page{width:210mm;height:297mm;background:#fff;color:#000;position:relative;box-shadow:0 2px 10px rgba(0,0,0,.18);
+  padding:20mm 20mm 10mm 23mm;display:flex;flex-direction:column;overflow:hidden;
+  font-family:Calibri,Carlito,"Segoe UI",Arial,sans-serif;font-size:12pt;line-height:1.404;
+  -webkit-print-color-adjust:exact;print-color-adjust:exact;font-kerning:normal;letter-spacing:-0.04px}
+.page *{box-sizing:border-box}
+.page .ruj-lt{margin-top:3mm}
+.page.draf::before{content:"DRAF";position:absolute;top:45%;left:50%;transform:translate(-50%,-50%) rotate(-30deg);font-size:120pt;font-weight:700;color:rgba(200,16,46,.07);pointer-events:none;letter-spacing:10px;font-family:Arial}
+.page .pg-body{flex:1 1 auto;min-height:0;overflow:visible}
+.page.limpah .pg-body{box-shadow:inset 0 -6px 0 rgba(220,38,38,.6)}
+.page p{margin:0}
+.page .b{margin:0}
+.page .bk{height:1.404em}
+.page .just{text-align:justify}
+.page .just.terpecah,.page .terpecah.just,.page .just .terpecah{text-align-last:justify}
+.page .tengah{text-align:center}
+.page .kanan{text-align:right}
+.page .tebal{font-weight:700}
+.page .judul14{font-size:14pt;font-weight:700}
+.page .inden{padding-left:12.7mm}
+.page .potong{text-decoration:line-through}
+.page .para .no{display:inline-block;min-width:12.7mm}
+.page .item{position:relative}
+.page .item .lbl{position:absolute;top:0}
+.page .item.just .isi{text-align:justify}
+.page .item.sambungan .lbl{display:none}
+.page .kop{position:relative;height:30.6mm;border-bottom:1.5pt solid #000;font-family:Arial,Helvetica,sans-serif;font-size:11pt;line-height:1.18}
+.page .kop-jata{position:absolute;left:-1.6mm;top:0;width:22.4mm;height:17.6mm;object-fit:contain}
+.page .kop-txt{position:absolute;left:25mm;top:.2mm}
+.page .kop-kanan{position:absolute;left:113.5mm;top:-4.4mm;white-space:nowrap}
+.page .kop-logo{display:flex;gap:8.5mm;margin-bottom:3mm;height:12.2mm}
+.page .kop-logo img{height:12.2mm;width:auto}
+.page .kop-kanan table{border-collapse:collapse;font-size:11pt}
+.page .kop-kanan td{padding:0;vertical-align:top}
+.page .kop-kanan td:first-child{width:13.6mm}
+.page .pautan{color:#0563c1}
+.page .kop-judul{text-align:center;font-weight:700;margin-top:.6mm}
+.page .ruj-wrap{padding-left:98mm;font-size:11pt}
+.page table.ruj{border-collapse:collapse;white-space:nowrap}
+.page table.ruj td{padding:0;vertical-align:top}
+.page table.ruj td:first-child{width:16.8mm;padding-right:1mm}
+.page .alamat{display:flex;justify-content:space-between;align-items:flex-end}
+.page .alamat-kiri{max-width:90mm}
+.page .alamat-kanan{border-collapse:collapse;margin-right:17mm;width:58mm}
+.page .alamat-kanan td{padding:0;vertical-align:top}
+.page .alamat-kanan td:first-child{width:16.8mm}
+.page .tajuk-kerja{font-weight:700;border-bottom:.75pt solid #000;padding-bottom:.4mm}
+.page .lamp-hdr{display:flex;justify-content:space-between;font-weight:700;gap:6mm}
+.page .dua-kol{display:grid;grid-template-columns:89mm 1fr}
+.page table.isian{border-collapse:collapse}
+.page table.isian td{padding:0;vertical-align:top}
+.page .dua-kol table.isian td:first-child{width:35mm}
+.page table.ybenar td:first-child{width:25mm}
+.page table.ybenar td:nth-child(2){width:13mm}
+.page .catatan9{font-size:9pt;line-height:1.3}
+.page .catatan10{font-size:10pt;line-height:1.3}
+.page .cat-item{display:grid;grid-template-columns:7mm 1fr;text-align:justify}
+.page .catatan10 .cat-item{grid-template-columns:14mm 1fr}
+.page .sk-item .isi{line-height:1.404}
+.page table.jadual-c{border-collapse:collapse;font-size:10pt;margin-left:2mm;width:calc(100% - 2mm)}
+.page table.jadual-c td{padding:0 0 .6mm;vertical-align:top;line-height:1.3}
+.page table.jadual-c td:first-child{width:51mm}
+.page table.jadual-c td:nth-child(2){width:4.5mm}
+.page table.jadual-c .nilai{font-size:8.5pt;font-weight:700}
+.page .gambar{margin-bottom:1.5mm}
+.page .foto{display:flex;gap:6.8mm;margin:2.4mm 0 0 6.5mm}
+.page .foto div{width:18mm;height:24.5mm;border:1px solid #000;box-shadow:1px 1px 0 #000}
+.page .c10{font-size:10pt}
+.page .grid-c{display:grid;grid-template-columns:83.5mm 1fr;row-gap:5mm;padding-left:2mm}
+.page .grid-c table.isian td:first-child{width:20mm}
+.page .kotak-cop{width:59.5mm;height:28.5mm;border:1.2px solid #000;margin-top:3mm}
+.page .nota8{font-size:8pt;font-style:italic;line-height:1.3}
+.page .sek-tajuk{display:grid;grid-template-columns:12.7mm 1fr;font-weight:700}
+.page table.butiran{border-collapse:collapse;margin-left:12.7mm;width:calc(100% - 12.7mm)}
+.page table.butiran td{padding:0;vertical-align:top}
+.page table.butiran td:nth-child(1){width:12.7mm}
+.page table.butiran td:nth-child(2){width:38mm}
+.page table.butiran td:nth-child(3){width:12.7mm}
+.page .nota-g{font-size:7pt;font-style:italic;margin-left:12.7mm;line-height:1.3}
+.page .nota7{font-size:7.5pt;line-height:1.3;margin-top:.5mm}
+.page .nota-car{font-size:10pt;line-height:1.35}
+.page table.sumpah{border-collapse:collapse;width:100%}
+.page table.sumpah td{padding:0}
+.page table.sumpah td:first-child{width:77mm}
+.page table.sumpah td:nth-child(2){width:15mm}
+.page .kop .laman{font-size:10pt;padding-top:.6mm}
+.page .jarak-c{margin-bottom:3mm}
+.page table.jadual-c td{padding:0;line-height:1.25}
+.page .gambar{margin-bottom:0}
+.page .foto{margin-top:1.8mm;margin-bottom:1.8mm}
+.page .nota-c{margin-top:4mm}
+.page .f11{font-size:11pt}
+.page .f115{font-size:11.5pt}
+.page .alamat{gap:4mm}
+.page .alamat-kiri{flex:1 1 auto;min-width:0;max-width:none}
+.page .alamat-kanan{flex:none}
+.page .alamat-kanan td:first-child{white-space:nowrap}
+.page .alamat-kanan td:last-child{overflow-wrap:anywhere}
+.page .pg-foot{flex:none;display:block;position:relative;height:34mm;padding:0;min-height:0;font-size:10pt;line-height:1.404}
+.page .pg-foot .ttd1,.page .pg-foot .ttd2{position:absolute;left:0}
+.page .pg-foot .ttd1{top:2mm}
+.page .pg-foot .ttd2{top:12.5mm}
+.page .pg-foot .ttd1 span,.page .pg-foot .ttd2 span{display:inline-block;width:50.7mm}
+.page .pg-foot .next{position:absolute;top:11.9mm;right:6.4mm;font-size:12pt}
+.page .pg-foot .pg-no{position:absolute;top:18.6mm;left:0;right:0;text-align:center;font-size:12pt;font-style:italic}
+.page .pg-foot .pg-ruj{position:absolute;top:24.6mm;left:0;font-size:9pt;font-style:italic;white-space:nowrap;margin:0}
+.page .kop-kanan table{font-size:10pt}
+.page .kop-kanan td:first-child{width:13.1mm}
+.page .ruj-wrap{padding-left:94.4mm;font-size:11.5pt}
+.page table.ruj td:first-child{width:17.7mm;padding-right:0}
+.page .ruj-lt{margin-top:0}
+.page table.ruj td:first-child{width:16.9mm}
+.page.tanpa-ttd .pg-foot{position:static;height:0}
+.page.tanpa-ttd .pg-foot .next{position:absolute;top:auto;bottom:5mm;right:26.4mm}
+.page.tanpa-ttd .pg-foot .pg-no{position:absolute;top:auto;bottom:1mm;left:0;right:0}
+.page .bk.bk-c{height:1.2em}
+.page table.sumpah.rapat td{line-height:1.33}
+.page .alamat{gap:0}
+.page .alamat-kiri{flex:0 0 86mm;width:86mm;max-width:86mm;overflow-wrap:anywhere;padding-right:3mm;box-sizing:border-box}
+.page .alamat-kanan{margin-left:auto}
+.page .alamat-kanan td.emel{overflow-wrap:break-word}
