@@ -23,3 +23,7 @@ aplikasi dalam iframe. Folder ini mengandungi **pembetulan** untuk `Index.html`.
 node apps-script/ujian/ujian.js apps-script/surat-engine.js apps-script/surat-tambahan.css
 ```
 Keputusan dijangka: semua kes LT = 7 helai, SH = 13 helai, `limpah` = 0.
+
+## Cara paling mudah (satu tampalan)
+Salin **seluruh** `TAMPAL-sebelum-body.html` dan tampal **tepat sebelum `</body>`** dalam `Index.html`.
+Tiada apa perlu dipadam — enjin v2.1 dimuat selepas enjin lama dan mengambil alih `window.SURAT` / `window.U`.
